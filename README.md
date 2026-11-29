@@ -79,10 +79,10 @@ covering  customer demand, restaurant preparation and diriver.
 #### Tools
 
 - Google-Colab
-  [Download here ](https://github.com/ainunjry/Tools_Project-2_Delivery-Analysis/blob/main/Delivery.ipynb)
+  [Click here to view G-Colab ](https://github.com/ainunjry/Tools_Project-2_Delivery-Analysis/blob/main/Delivery.ipynb)
 - XAMPP PhpMyAdmin - Data analysis
   [Click here to view SQL Queries](https://github.com/ainunjry/Tools_Project-2_Delivery-Analysis/blob/main/Script-portfolio-2-delivery-order.sql)
-- Tableau - Visualization
+- Tableau - Visualization [Click here to view the Interactive dashboard](https://github.com/ainunjry/Tools_Project-2_Delivery-Analysis/blob/main/Tableau%20portfolio_2.gif)
 
 #### Business Questions
 1. What drives actual delivery time ?
