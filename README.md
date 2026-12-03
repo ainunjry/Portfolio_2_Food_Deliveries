@@ -1011,7 +1011,10 @@ Due to limitatio in tableau version, I have provided visualization in GIF and MP
 
 
 
+- [Click here to view portfolio-1, "E-commerce"](https://github.com/ainunjry/Portfolio1_E-commerce)
 
+
+- [Click here to view portfolio_3, "Customer Service Performance"](https://github.com/ainunjry/Portfolio_3_Customer_Service)
 
 
 
