@@ -1002,7 +1002,7 @@ this can be bridged with early  information prior to placing orders.
 Since multi columns are interdependent, either the categories in restaurant or customer type, 
 tracking the  lifecycle from preparation time to actual deliveries is crucial to observe its mobility and the relationship.
 I dropped some insignificant columns to optimize the file size , for uploading into phpmyadmin such as order_timestamp and delivery_area.
-Due to limitatio in tableau version, I have provided visualization in GIF and MP4 format to ensure concice dashboard view.
+Due to limitation in tableau version, I have provided visualization in GIF and MP4 format to ensure concice dashboard view.
 
 ![Click here to view dashboard](https://github.com/ainunjry/Tools_Project-2_Delivery-Analysis/blob/main/Tableau%20portfolio_2.gif)
 
